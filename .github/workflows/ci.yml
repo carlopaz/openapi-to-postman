@@ -1,0 +1,15 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    uses: carlopaz/.github/.github/workflows/ci-python.yml@main
+    with:
+      python-version: "3.12"
