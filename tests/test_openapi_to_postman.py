@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 EXAMPLE = ROOT / "examples" / "petstore.json"
 
 sys.path.insert(0, str(ROOT))
-from openapi_to_postman import build_collection, load_spec  # noqa: E402
+from openapi_to_postman import build_collection, load_spec
 
 
 def test_load_spec():
