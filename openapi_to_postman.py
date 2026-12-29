@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 """Convert an OpenAPI 3.x specification into a Postman Collection v2.1."""
 
 from __future__ import annotations
